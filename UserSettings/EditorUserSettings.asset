@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!162 &1
+EditorUserSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 4
+  m_ConfigSettings:
+    RecentlyUsedSceneGuid-0:
+      value: 5654065756010c0d55080a7713270b4410151c29747022677f7a1e6bb2e3656c
+      flags: 0
+    RecentlyUsedSceneGuid-1:
+      value: 02060c51570c5d0a5f5a55244221064440154c7b7c7e75632e7e1e6ae7b26268
+      flags: 0
+    RecentlyUsedSceneGuid-2:
+      value: 550800535201080a0f0c5b77167007444e4f4f2b297a20647d781e66b0b5656e
+      flags: 0
+    RecentlyUsedSceneGuid-3:
+      value: 5b54515704570f0e5f0b5b2714255e44474f192f797a2365287f4535e3b0356e
+      flags: 0
+    RecentlyUsedSceneGuid-4:
+      value: 5309055350535159090a587644265b4444154a7b747b7e32747c4936b2b3636d
+      flags: 0
+    RecentlyUsedSceneGuid-5:
+      value: 025705005702585d5a575d73117a0f44154e497e2d7c20642f2b1e37e6b6303b
+      flags: 0
+    RecentlyUsedSceneGuid-6:
+      value: 5b02505603055d0d08565f7040205a4410164b7f282d71362b7d1b66e1b6316a
+      flags: 0
+    RecentlyUsedSceneGuid-7:
+      value: 5a545157520659020c0a0f7a13770644124f4c7b2e7d2035757e4466b0b96639
+      flags: 0
+    RecentlyUsedSceneGuid-8:
+      value: 0709575207545d0b5e080d23477b0744144e19737f7071682f2a496ae3b4653c
+      flags: 0
+    RecentlyUsedSceneGuid-9:
+      value: 550106055c0d0f0c0e58552643770d444e161d2e7b7d22337a704b35e4b46468
+      flags: 0
+    UnityRemoteCompression:
+      value: 29617121
+      flags: 0
+    UnityRemoteDevice:
+      value: 2d5e5a03
+      flags: 0
+    UnityRemoteResolution:
+      value: 275e4308165c135e
+      flags: 0
+    vcSharedLogLevel:
+      value: 0d5e400f0650
+      flags: 0
+  m_VCAutomaticAdd: 1
+  m_VCDebugCom: 0
+  m_VCDebugCmd: 0
+  m_VCDebugOut: 0
+  m_SemanticMergeMode: 2
+  m_DesiredImportWorkerCount: 2
+  m_StandbyImportWorkerCount: 2
+  m_IdleImportWorkerShutdownDelay: 60000
+  m_VCShowFailedCheckout: 1
+  m_VCOverwriteFailedCheckoutAssets: 1
+  m_VCProjectOverlayIcons: 1
+  m_VCHierarchyOverlayIcons: 1
+  m_VCOtherOverlayIcons: 1
+  m_VCAllowAsyncUpdate: 1
+  m_ArtifactGarbageCollection: 1

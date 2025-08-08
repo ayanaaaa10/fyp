@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/Backup/Home.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/Kuiz.unity
+    guid: b18fcd2dd677a49468a117672f69e04a
+  - enabled: 1
+    path: Assets/Scenes/Main.unity
+    guid: 602c98f7c69d34248aed75dc796ff400
+  - enabled: 1
+    path: Assets/Scenes/Permainan.unity
+    guid: b9e093fcaea8e4942bdd247b7731b499
+  - enabled: 1
+    path: Assets/Scenes/PuzzleWord.unity
+    guid: 5f3010a3193a2024195d1194c43f08f5
+  - enabled: 1
+    path: Assets/Scenes/Backup/RealitiTerimbuh.unity
+    guid: 5d92ad24cefa227408b5b966354f7e7a
+  - enabled: 1
+    path: Assets/Scenes/ModulInfo.unity
+    guid: d8c4ba403faa7884b9a93878bc49a41d
+  - enabled: 1
+    path: Assets/Scenes/Modul1.unity
+    guid: 9ee17309adc8c494d841b5fe8795292a
+  - enabled: 1
+    path: Assets/Scenes/Backup/Dashboard.unity
+    guid: fe1890c9a23d77240a8a5a0f5553adbd
+  - enabled: 1
+    path: Assets/Scenes/VideoPage.unity
+    guid: 5e2134e68ff5cd44fbdc88d723c80c14
+  - enabled: 1
+    path: Assets/Scenes/Tutorial.unity
+    guid: a7872941249f2b946b410633c7c9e260
+  - enabled: 1
+    path: Assets/Scenes/Video2.unity
+    guid: 694574a1bb75f384887ae2f401c52516
+  - enabled: 1
+    path: Assets/Scenes/Video3.unity
+    guid: 8ee1abf52e7edfa418ae52e5e68fa0a6
+  - enabled: 1
+    path: Assets/Scenes/ARplanet.unity
+    guid: 83d0f046e8320ce4fa35de7ff4f5c6e2
+  - enabled: 1
+    path: Assets/Scenes/StartPuzzle.unity
+    guid: 08155f8bdd444ed42b21838b954e0375
+  - enabled: 1
+    path: Assets/Scenes/StartKuiz.unity
+    guid: af1f271f7911a904c914a4f4bbcdd6dc
+  m_configObjects:
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 79a121d3d1e58664aac2ce7a900a3aed, type: 2}
+    UnityEditor.XR.ARKit.ARKitSettings: {fileID: 11400000, guid: debe1f28634d06f4093662bb0c8b2588, type: 2}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: c37d0042277eb504c948c2d82bed3872, type: 2}
+    com.unity.xr.magicleap.magic_leap_settings: {fileID: 11400000, guid: 881b0cdf1ab828c4e9c486d9c4a2c7e1, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 9ca3e59253392aa429c6583f02e7be51, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 836ea70dcfe961b4e9625354ee87c702, type: 2}
